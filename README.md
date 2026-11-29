@@ -193,29 +193,39 @@ python evaluate.py --human results/human_filled.csv   # 合并人工结果
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。仓库只分发 skill 本体；配套的 A1 学术海报是另一份作业交付物，未包含在此（`poster/` 已在 `.gitignore` 中排除）。
+MIT，见 [LICENSE](LICENSE)。
+
+## 课程作业交付物
+
+`deliverables/` 目录下是本项目的最终提交材料：
+
+- `01_A1海报.pdf`：A1 竖版海报（594×841mm，1 页，纯矢量），含真实案例动机与三组正确率对照。
+- `02_讲稿_对海报汇报_5分钟版.docx / .pdf / .html`：对着海报讲稿，正文约 1190 字，5 分钟左右；红框为逐字台词，金色竖线为指位动作。
+
+ `.md` 源文件见 `docs/poster_talk_5min.md`（5 分钟版）与 `docs/poster_talk_final.md`（10 分钟原版）。海报源文件在 `poster/`（未随 skill 分发，已在 `.gitignore` 中排除）。
 
 ## 引用
 
 ```bibtex
 @misc{premiseledger2026,
   title  = {premise-ledger: 给 AI 的推理记账},
-  author = {premise-ledger contributors},
+  author = {李姿, 张妍},
   year   = {2026},
   note   = {华东师范大学数学科学学院，AI 工具与技能构建 期末项目},
   url    = {https://github.com/chestnuuut63/premise-ledger}
 }
 ```
 
-改团队名 / 姓名 / 学号 / 仓库地址只需编辑 `poster/poster.html` 里的方括号占位符；把校徽 PNG 放到 `poster/assets/logo.png` 会自动嵌进页脚。详见 `poster/README.md`（含纸张、CMYK、出血建议）。
+姓名与学号已填入海报页脚；如需再改，编辑 `poster/poster.html`。校徽 PNG 放到 `poster/assets/logo.png` 会自动嵌进页脚。详见 `poster/README.md`（含纸张、CMYK、出血建议）。
 
 海报上的每个数字都可追溯到本仓库的评测输出，对照表见 `poster/README.md` 末节。
 
 ## 团队
 
-| 成员 | 分工 |
-|---|---|
-| （待填） | 内核与检测 / 数据集与评分器 / 文档与海报 |
+| 成员 | 学号 | 分工 |
+|---|---|---|
+| 李姿 | 10241510410 | 内核与检测 / 数据集与评分器 |
+| 张妍 | 10241510477 | 文档与海报 / 评测与讲稿 |
 
 ## License
 
