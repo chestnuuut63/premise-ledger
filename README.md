@@ -111,7 +111,6 @@ premise-ledger/
 ├── demo_scenario/run_scenario.py  会话实例：烘焙店二店回本测算，9 轮实录（详见 docs/usage_scenario.md）
 ├── rsi/run_rsi.py        受限 RSI：让账本自己发现该记哪些字段（两折交叉 + 信号解耦 + 固定预算）
 ├── docs/demo_walkthrough.md   demo 与评测的逐行导读（含五分钟逐字稿）
-├── docs/poster_talk.md        对着 A1 海报的汇报稿：90 秒 / 5 分钟 / 8 分钟 + 追问应答
 ├── docs/skill_self_eval.md    七维自评报告：94.4/100 + 改进空间
 ├── docs/usage_scenario.md     真实会话实录：9 轮烘焙店回本测算
 └── results/              答案键、测评表、评测报告
@@ -200,9 +199,8 @@ MIT，见 [LICENSE](LICENSE)。
 `deliverables/` 目录下是本项目的最终提交材料：
 
 - `01_A1海报.pdf`：A1 竖版海报（594×841mm，1 页，纯矢量），含真实案例动机与三组正确率对照。
-- `02_讲稿_对海报汇报_5分钟版.docx / .pdf / .html`：对着海报讲稿，正文约 1190 字，5 分钟左右；红框为逐字台词，金色竖线为指位动作。
 
- `.md` 源文件见 `docs/poster_talk_5min.md`（5 分钟版）与 `docs/poster_talk_final.md`（10 分钟原版）。海报源文件在 `poster/`（未随 skill 分发，已在 `.gitignore` 中排除）。
+海报源文件在 `poster/`（未随 skill 分发，已在 `.gitignore` 中排除）。
 
 ## 引用
 
@@ -222,10 +220,10 @@ MIT，见 [LICENSE](LICENSE)。
 
 ## 团队
 
-| 成员 | 学号 | 分工 |
-|---|---|---|
-| 李姿 | 10241510410 | 内核与检测 / 数据集与评分器 |
-| 张妍 | 10241510477 | 文档与海报 / 评测与讲稿 |
+| 成员 | 学号 |
+|---|---|
+| 李姿 | 10241510410 |
+| 张妍 | 10241510477 |
 
 ## License
 
